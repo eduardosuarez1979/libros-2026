@@ -126,9 +126,9 @@ details li i{font:italic 16px/1.4 "PT Serif",Georgia,serif;color:var(--ink)}
 footer{margin-top:48px;border-top:1px solid var(--rule);padding-block:24px 56px}
 .pasos{display:none}
 @media(max-width:759px){
-.libros:not(.solo){flex-wrap:nowrap;justify-content:flex-start;gap:16px;margin-inline:-20px;padding:4px 20px 12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none}
+.libros:not(.solo){flex-wrap:nowrap;justify-content:flex-start;gap:14px;margin-inline:-20px;padding:4px 20px 12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none}
 .libros:not(.solo)::-webkit-scrollbar{display:none}
-.libros:not(.solo) li{flex:none;width:calc((100vw - 36px)/1.5);scroll-snap-align:start}
+.libros:not(.solo) li{flex:none;width:calc((100vw - 48px)/2.25);scroll-snap-align:start}
 .pasos{display:flex;align-items:center;justify-content:flex-end;margin-top:4px}.pasos span{margin-right:auto}
 .pasos button{width:44px;font-size:22px;color:var(--ink)}.pasos button:disabled{opacity:.25;cursor:default}
 details{margin-top:8px!important}}
@@ -348,6 +348,7 @@ sec.filter(b => b[4].length > 1).each(function(b){
  const ant = p.append('button').attr('aria-label','Libro anterior').text('‹').on('click', () => mueve(-1));
  const sig = p.append('button').attr('aria-label','Libro siguiente').text('›').on('click', () => mueve(1));
  const mira = () => {
+  p.style('display', ul.scrollWidth <= ul.clientWidth + 4 ? 'none' : null); // sin flechas si caben todos
   const fin = ul.scrollLeft + ul.clientWidth >= ul.scrollWidth - 4, i = fin ? n : Math.round(ul.scrollLeft/(paso() || 1)) + 1;
   cta.text(`${i} de ${n}`); ant.property('disabled', ul.scrollLeft < 4); sig.property('disabled', fin);
  };
