@@ -35,6 +35,18 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .opts button[aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--ink)}
 @media(min-width:760px){body{font-size:20px}.sans{font-size:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#listas{margin-top:72px;margin-bottom:48px}
+#listas h3{font:700 15px/1.4 "PT Sans",Arial,sans-serif;margin:0 0 6px}
+.lista+.lista{margin-top:36px}
+.lista ul{list-style:none;margin:0;padding:0}
+.lista li{padding:12px 0;border-top:1px solid var(--rule);line-height:1.45;font-size:17px}
+.lista li span{display:block;margin-top:3px}
+.plegada li:nth-child(n+4){display:none}
+.plegada ul{-webkit-mask-image:linear-gradient(#000 55%,rgb(0 0 0/.12));mask-image:linear-gradient(#000 55%,rgb(0 0 0/.12))}
+.lista button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:48px;padding:0;background:none;border:0;border-block:1px solid var(--rule);color:var(--link);cursor:pointer;text-align:left}
+.lista button b{font:400 22px/1 "PT Sans",Arial,sans-serif}
+.lista button:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 </style></head><body>
 
 <style>
@@ -135,6 +147,37 @@ details{margin-top:8px!important}}
 @media(min-width:760px){.libros{gap:40px 24px}.libros li{width:164px}.boc{font-size:19px}.libros.c4{max-width:740px}.libros.c5{max-width:932px}}
 </style>
 <main id="art"></main>
+<section id="listas" class="col">
+<h2>Otras listas de 2026</h2>
+<div class="lista plegada">
+<h3>Medios</h3>
+<ul id="l-medios">
+<li><a href="https://elpais.com/babelia/2026-12-12/los-50-mejores-libros-de-2026.html" target="_blank" rel="noopener">El País</a><span>Los 50 mejores de Babelia, con <i>Koljós</i> en el primer puesto y <i>London Falling</i> en el tercero.</span></li>
+<li><a href="https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html" target="_blank" rel="noopener">The New York Times</a><span>Cinco títulos de ficción y cinco de no ficción. No coincide con ninguno de los míos.</span></li>
+<li><a href="https://letraslibres.com/literaturas/nuestras-lecturas-de-2026/" target="_blank" rel="noopener">Letras Libres</a><span>Seis lecturas de cada uno de sus 21 colaboradores.</span></li>
+<li><a href="https://www.sololibri.net/10-libri-classifica-qualita-La-lettura-2026.html" target="_blank" rel="noopener">la Lettura</a><span>Los diez mejores en Italia, con Emmanuel Carrère y Elizabeth Strout en el podio.</span></li>
+<li><a href="https://fivebooks.com/books/best-books-2026/" target="_blank" rel="noopener">Five Books</a><span>Listas de expertos por géneros: economía, biografía, novela histórica o memorias.</span></li>
+<li><a href="https://themillions.com/2026/12/a-year-in-reading-2026.html" target="_blank" rel="noopener">The Millions</a><span>24 autores y editores cuentan qué han leído este año.</span></li>
+<li><a href="https://www.newyorker.com/best-books-2026" target="_blank" rel="noopener">The New Yorker</a><span>Lo mejor del año en ficción, ensayo y poesía.</span></li>
+<li><a href="https://aristeguinoticias.com/2712/cultura/mis-libros-del-ano-13-escritores-comparten-sus-mejores-lecturas-de-2026/" target="_blank" rel="noopener">Aristegui Noticias</a><span>Trece escritores, entre ellos Claudia Piñeiro, que elige <i>Crac</i>, y Jorge Volpi, que elige <i>Flesh</i>.</span></li>
+</ul>
+<button type="button" class="sans" aria-expanded="false" aria-controls="l-medios"><span>Ver las 8 listas</span><b aria-hidden="true">+</b></button>
+</div>
+<div class="lista plegada">
+<h3>Periodistas, escritores y lectores</h3>
+<ul id="l-personas">
+<li><a href="https://maventrap.eu/que-leo/" target="_blank" rel="noopener">Pablo R. Suanzes</a><span>El periodista de <i>El Mundo</i> lleva 66 libros este año. Entre ellos, <i>La mochila</i> y <i>La bola</i>.</span></li>
+<li><a href="https://republicadelasletras.acescritores.com/2026/12/16/lo-que-hemos-leido-mis-cinco-favoritos-de-2026-y-menciones-de-honor/" target="_blank" rel="noopener">Eduardo Laporte</a><span>Sus cinco favoritos empiezan por <i>La mochila</i> y <i>Nosotras</i>.</span></li>
+<li><a href="https://javierborras.substack.com/p/libros-leidos-en-2026" target="_blank" rel="noopener">Javier Borràs</a><span>53 libros del investigador del CIDOB, de los clásicos griegos a la política china.</span></li>
+<li><a href="https://javierstaines.substack.com/p/el-2026-en-libros" target="_blank" rel="noopener">Javier Martínez Staines</a><span>Sus lecturas ordenadas por el efecto que le causaron, con un rincón para las decepciones.</span></li>
+<li><a href="https://lahierbaroja.com/2026/12/28/balance-de-2026-i-lo-mejor/" target="_blank" rel="noopener">Lahierbaroja</a><span>El balance de una bloguera, de Miguel de Unamuno a Benjamín Labatut.</span></li>
+<li><a href="https://felixsimon.substack.com/p/my-favourite-books-of-2026" target="_blank" rel="noopener">Felix Simon</a><span>Las recomendaciones de un investigador del Reuters Institute.</span></li>
+<li><a href="https://rgm314.substack.com/p/my-year-in-reading-2026" target="_blank" rel="noopener">Regan Mies</a><span>Unos sesenta libros al hilo de su año, con mucha literatura traducida.</span></li>
+<li><a href="https://www.lorenzoruffino.it/p/libri-letti-2026" target="_blank" rel="noopener">Lorenzo Ruffino</a><span>Ensayos y novelas en italiano, con nota del 1 al 5.</span></li>
+</ul>
+<button type="button" class="sans" aria-expanded="false" aria-controls="l-personas"><span>Ver las 8 listas</span><b aria-hidden="true">+</b></button>
+</div>
+</section>
 <div class="col texto cierre"><p>¿Qué libros me recomiendas leer en los próximos meses? ¿Alguno que hayas disfrutado este año? ¿Alguno relacionado con los que cito aquí? Te leo en <a href="https://filandon.substack.com/p/los-libros-que-lei-en-2026/comments" target="_blank" rel="noopener">los comentarios de mi Substack</a> y te deseo las mejores lecturas para 2027.</p></div>
 <footer class="col sans"><p>Los enlaces de compra abren la búsqueda del título en Casa del Libro (español), Feltrinelli (italiano) y Blackwell’s (inglés).</p></footer>
 
@@ -337,6 +380,16 @@ const fl = fav.append('ul').selectAll('li').data(f => f[2].map(t => libros.find(
 fl.append('a').attr('href', d => '#' + d.id).text(d => d.t)
  .on('click', (e,d) => { e.preventDefault(); document.getElementById(d.id).scrollIntoView({block:'start',inline:'start'}); });
 fl.append('span').attr('class','sans').text(d => d.a);
+
+// OTRAS LISTAS: tres a la vista y el resto con el botón +
+document.querySelectorAll('.lista').forEach(l => {
+ const b = l.querySelector('button'), t = b.querySelector('span'), cerrado = t.textContent;
+ b.addEventListener('click', () => {
+  const p = l.classList.toggle('plegada');
+  b.setAttribute('aria-expanded', !p); t.textContent = p ? cerrado : 'Ver menos'; b.querySelector('b').textContent = p ? '+' : '–';
+  if (p) l.scrollIntoView({block:'nearest'});
+ });
+});
 
 // CARRUSEL en móvil: se desliza con el dedo, con las flechas del teclado o con los botones
 sec.filter(b => b[4].length > 1).each(function(b){
